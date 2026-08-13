@@ -33,3 +33,10 @@ Um sistema de gerenciamento de estoque de alta performance desenvolvido em C++17
 │   └── GerenciadorEstoque.cpp
 ├── main.cpp
 └── README.md
+
+Como Executar
+Clone o repositório ou baixe o código fonte.
+
+Abra o arquivo de solução .sln no Visual Studio.
+
+Compile e execute o projeto pressionando F5 ou Ctrl + F5.
